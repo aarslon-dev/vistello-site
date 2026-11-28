@@ -1,0 +1,113 @@
+{
+ "updates": [
+  {
+   "label": "Weather history playback",
+   "icon": "history"
+  },
+  {
+   "label": "Wind sports, fishing and boating",
+   "icon": "outdoors"
+  },
+  {
+   "label": "Financial data (opt-in)",
+   "icon": "finance"
+  },
+  {
+   "label": "Daily puzzles",
+   "note": "ONE AT LAUNCH · MORE IN UPDATES",
+   "icon": "puzzle"
+  },
+  {
+   "label": "Focus timer and tasks",
+   "icon": "focus"
+  },
+  {
+   "label": "Your photos on display",
+   "icon": "photos"
+  },
+  {
+   "label": "Studio: your app and YouTube stats",
+   "icon": "studio"
+  },
+  {
+   "label": "Screenshots and screen recording",
+   "icon": "capture"
+  },
+  {
+   "label": "Sky and space: ISS passes, space weather, earthquakes",
+   "icon": "space"
+  },
+  {
+   "label": "Voice",
+   "icon": "voice"
+  }
+ ],
+ "faq": [
+  {
+   "question": "What is Vistello?",
+   "answer": "Vistello is a touchscreen desk companion, in a 7″ and a 10.1″ size, that sits beside your monitor. It shows your weather, live trains for your station, the planes flying overhead, the tide, your home cameras and doorbell, and the status of your AI coding agents. A free app on your computer gathers the data and sends it to Vistello over your home Wi-Fi. Vistello is made by ImaginaDev LLC and is getting ready for Kickstarter."
+  },
+  {
+   "question": "Who is Vistello for?",
+   "answer": "People who work at a desk and want what matters in view without switching windows: developers who run AI agents, commuters who need the next train, people who follow the weather or the tide, and home-lab owners who run AdGuard Home, Proxmox or Home Assistant."
+  },
+  {
+   "question": "How much will Vistello cost?",
+   "answer": "Prices are announced before the Kickstarter campaign opens. The first backers save up to 40% off the planned retail price, and email subscribers hear first when the early-bird rewards open."
+  },
+  {
+   "question": "Does Vistello need a computer?",
+   "answer": "Yes, for most of what it shows. A free app on your computer gathers the data and sends it to Vistello over your home Wi-Fi. It runs on Windows today, with a Mac app planned for launch."
+  },
+  {
+   "question": "What if my computer is asleep?",
+   "answer": "It depends on the widget. Some don’t need a constant data feed and keep working on their own, like the clock, the globe with sunrise and sunset, and the moon. Others, like live weather, transit and cameras, pick up again as soon as your computer wakes."
+  },
+  {
+   "question": "Is there a subscription?",
+   "answer": "No. There’s no subscription and no Vistello account. Depending on where you live, a few features may ask for a free key from a data provider, and the app shows you how to get one."
+  },
+  {
+   "question": "Which cities have transit?",
+   "answer": "Major cities across the US, Canada and Europe, with more to come. Don’t see yours? Tell us at info@imaginadev.com."
+  },
+  {
+   "question": "Which cameras work?",
+   "answer": "Most home cameras that support RTSP, a common streaming standard. Home Assistant users can bring their cameras along too."
+  },
+  {
+   "question": "What sizes will there be?",
+   "answer": "Two sizes are in the works: 7″ and 10.1″."
+  },
+  {
+   "question": "What's in the box?",
+   "answer": "Vistello and a USB-C cable. Like most phones today, it doesn't come with a charger: any USB-C phone charger you already have will power it."
+  },
+  {
+   "question": "What about privacy?",
+   "answer": "Vistello has no camera and needs no account. It talks only to your computer, on your own network, and never sends your files, prompts or camera feeds anywhere."
+  },
+  {
+   "question": "When can I get one?",
+   "answer": "Vistello is getting ready for Kickstarter. Subscribers hear first when it launches."
+  }
+ ],
+ "cities": {
+  "working": [
+   "New York",
+   "Boston",
+   "Philadelphia",
+   "London",
+   "Berlin",
+   "Amsterdam",
+   "Toronto",
+   "Seattle",
+   "Los Angeles",
+   "Chicago",
+   "Vancouver",
+   "Paris",
+   "San Francisco Bay Area",
+   "Washington DC"
+  ]
+ }
+}

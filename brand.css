@@ -1,0 +1,126 @@
+/* Quiet Signal: pastel sage + eucalyptus, with a dusty rose signal. */
+:root{--paper:#fafcf9;--ink:#23483e;--muted:#52685e;--line:#d7e2d9;--coral:#a95b86;--sage:#c4dec7;--eucalyptus:#629c84;--rose:#d598b7;--forest:#23483e}
+.site-header{background:rgba(250,252,249,.97)}.wordmark{color:var(--forest);gap:9px;font-size:32px;letter-spacing:-1.8px}.wordmark .logo-mark{width:39px;height:39px;flex-shrink:0}.wordmark>span{line-height:1}.button{background:var(--forest);color:#fff}.button:hover{background:#356454}.dark-button{background:var(--forest);color:#fff}.dark-button:hover{background:#356454}.coral,.hero .coral,.asterisk{color:#ae628d}a:focus-visible,button:focus-visible,input:focus-visible{outline-color:#a1557b}.hero-art{background-color:#e2eee3;background-image:radial-gradient(#54756326 .8px,transparent .8px)}.hero-art .orbit{border-color:#9fbaa6}.sun-disc{background:#d598b7}.device-illustration{border-color:#23483e}.device-face,.mood-screen{background:#edf3ee}.lids{fill:#edf3ee}.hello-note{background:#f5e6ed;border-color:#dbc6d2}.hello-note .note-mark{border-color:#a1557b}.hello-note .note-mark:after{background:#a1557b}.hero-peek{border-color:#fffdfd;background:#fffdfd}.hero-peek figcaption{color:#52685e}.email-row{border-color:#c1d3c6}.mood-screen{border-color:#cadbce}.mood-controls button[aria-pressed=true],.style-controls button[aria-pressed=true]{background:var(--forest)}.notice-dot{background:#cf91b0}.feature-nav nav a:nth-child(1) svg{stroke:#548c78}.feature-nav nav a:nth-child(2) svg{stroke:#927646}.feature-nav nav a:nth-child(3) svg{stroke:#ad688e}.feature-nav nav a:nth-child(4) svg{stroke:#486d61}.feature-nav nav a:nth-child(5) svg{stroke:#8d6884}.feature-nav a:hover{color:#96456f}.feature-nav a:hover svg{stroke:#96456f}
+.transform-story{background:#edf3ed}.scene-ring{background:#d4e7d5}.scene-orbit{border-color:#99b5a2}.mini-window{border-color:#c6d8cb;box-shadow:0 12px 35px #23483e12}.assembled-device{border-color:var(--forest);background:#edf3ee}.assembly-face svg{fill:var(--forest)}.story-chapters button{color:#566c5f;border-color:#c3d4c7}.story-chapters button[aria-pressed=true]{color:#7d3b5e;border-bottom-color:#b9789c}.scene-caption span:last-child{color:#52685e}.story-track{background:#d3e1d5}.story-track span{background:#ad688e}
+.panel-weather{background:#e4f0e9}.weather-art{background:#8dbba8}.radar-image{border-color:#f1f8f3}.dial-image{border-color:#fffafc}.weather-art .art-credit{color:#23483e}.panel-commute{background:#f4efd9}.commute-art{background:#d2dcb8}.commute-art>:is(img,video){border-color:#f8f6e9;box-shadow:0 15px 30px #23483e20}.arrival-ticket{border-color:#8e986b40}.panel-home{background:#f3e5ec}.home-art{background:#d5a8bf}.home-window{background:#ecd2e0}.home-window svg{stroke:#9f6d86}.window-sun{background:#d7e6c6}.home-notice{background:#fffafc;box-shadow:0 15px 35px #5c354520}.home-notice>span{color:#88586f}.home-notice p{color:#6b5964}.panel-desk{background:#23483e}.panel-desk .stack-copy>p{color:#d8e9df}.panel-desk .eyebrow{color:#d8e9df}.panel-desk .availability{border-color:#8cae9a;color:#e0eee5}.panel-desk li{border-color:#ffffff25}.desk-art{background:#629c84}.desk-art>:is(img,video){border-color:#203d34}.desk-orbit{border-color:#c4dec7}.day-visual .style-preview{background:#deebe0}.day-step>:is(img,video){border-color:#deebe0}.toppi-step>:is(img,video){border-color:#efd5e2}.evening-step>:is(img,video){border-color:#98beaa}.day-step.is-active .eyebrow{color:#98547a}.swatch.light{background:#c4dec7}.swatch.dark{background:#23483e}.swatch.vistello{background:linear-gradient(135deg,#629c84 50%,#d598b7 50%)}.updates-list span{color:#5b7163}.computer-line{border-color:#547563;background:#edf3ee}.computer-line:before,.computer-line:after{background:#547563}.computer-line span{background:repeating-linear-gradient(to bottom,#d6e4d9 0px,#d6e4d9 1px,transparent 1px,transparent 17px)}.wifi-line svg{stroke:#629c84}.mini-device{border-color:#23483e;background:#e2eee3}.mini-device i{background:#23483e}.signup-section{background:#efd9e4}.signup-section h2 span{color:#a1557b}.signup-section .eyebrow,.signup-section .fineprint{color:#3d594c}.signup-decoration i{background:#629c84}.signup-section .signup-vip-note{color:#3d594c}.motion-toggle{border-color:#c8d8cc;background:#fffdfd;color:#23483e;box-shadow:0 3px 15px #23483e10}.motion-toggle:hover{background:#f3e5ec}.reservation-card{background:#e0ece2}.preview-banner{background:#f1e2eb;color:#4b3f48}.preview-notice{color:#586d5f}.legal p{color:#52685e}
+@media(max-width:760px){.site-header .wordmark,.footer-top .wordmark{font-size:29px;gap:7px}.wordmark .logo-mark{width:32px;height:32px}.story-chapters button{border-color:#bfcebf}.story-chapters button[aria-pressed=true]{background:#23483e;color:#fff}.hero .hero-copy h1{font-size:clamp(5.2rem,21vw,8rem)}}
+.wordmark .logo-full{height:42px;width:auto;display:block}.footer-top .wordmark .logo-full{height:38px}.how-specs{margin-top:45px;text-align:center}.source-note a.underlined{font-size:12px;min-height:0}
+@media(max-width:760px){.wordmark .logo-full{height:34px}.how-specs{text-align:left}}
+/* Eyes (from docs/design/presence_eyes): lids are masks painted in the screen colour */
+.face2{width:100%;display:block;aspect-ratio:1024/600;--scr:#edf3ee}.face2 .eyes{fill:var(--forest);transform-box:view-box;transform-origin:512px 285px;animation:blink2 4.6s infinite}.face2 .lid{fill:var(--scr);transition:transform .5s cubic-bezier(.3,.7,.3,1)}.face2 .tl{transform-box:fill-box;transform-origin:50% 100%}.face2 .bl{transform-box:fill-box;transform-origin:50% 0}.face2 .look{transition:transform .55s cubic-bezier(.3,.7,.3,1)}
+[data-face=waiting] .face2 .look{transform:translate(78px,-46px)}[data-face=happy] .face2 .look{transform:translateY(-10px)}[data-face=happy] .face2 .bl{transform:translateY(-150px)}[data-face=happy] .face2 .eyes,[data-face=sleep] .face2 .eyes{animation:none}
+[data-face=worried] .face2 .look{transform:translate(34px,-26px)}[data-face=worried] .face2 .tl-l{transform:translateY(62px) rotate(-22deg)}[data-face=worried] .face2 .tl-r{transform:translateY(62px) rotate(22deg)}
+[data-face=squint] .face2 .tl{transform:translateY(92px)}[data-face=squint] .face2 .bl{transform:translateY(-58px)}
+[data-face=sleep] .face2 .tl{transform:translateY(168px)}.mood-screen{transition:background .5s}.mood-screen[data-face=sleep]{background:#cfd8de}.mood-screen[data-face=sleep] .face2{--scr:#cfd8de}
+@keyframes blink2{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.06)}}
+.mood-screen{position:relative}.mood-status{position:absolute;bottom:18px;left:0;right:0;text-align:center;font:14px/1.4 "Courier New",monospace;color:#52685e}.mood-icon{position:absolute;top:14px;right:18px;width:76px;height:76px}.mood-caption{text-align:center;font-size:19px;color:var(--ink);margin:18px auto 0;max-width:520px;line-height:1.45}.mood-controls{flex-wrap:wrap;justify-content:center}.mood-controls button{font-size:15px}
+.device-face .face2{--scr:#edf3ee}
+/* Readability: nothing important in small print */
+p{font-size:1.15rem}.hero-description{font-size:19px!important;line-height:1.6}.offer{font-size:17px}.fineprint{font-size:14px}.source-note{font-size:15px!important;line-height:1.55!important}.intro-strip p{font-size:18px}
+.stack-copy>p:not(.eyebrow){font-size:18px!important;max-width:440px}.stack-copy ul{font-size:16px!important}.stack-copy li{padding:7px 0}.stack-copy .source-note{font-size:15px!important}
+.section-heading>p{font-size:19px}.transform-copy>p:not(.eyebrow){font-size:18px;max-width:360px}
+.updates-section p:not(.eyebrow){font-size:17px!important}.updates-list div{font-size:17px}.updates-list span{font-size:11px}
+.day-step>p:not(.eyebrow){font-size:18px}.day-step .source-note{font-size:15px!important}.day-caption{font-size:16px}
+.feature-heading>p{font-size:18px}.how-details h3{font-size:26px}.how-details p{font-size:17px}.how-details .availability{font-size:13px;margin:0 6px 6px 0;display:inline-block}
+.how-specs p{font-size:18px;margin:0 0 10px}.how-specs .specs-strip{font:15px/1.6 "Courier New",monospace;color:#3d594c}
+.signup-section>div>p:not(.eyebrow){font-size:19px!important}.signup-section .signup-vip-note{font-size:17px!important;font-weight:bold}
+.faq-list summary{font-size:20px}.faq-list details p{font-size:17px}.footer-bottom{font-size:13px}
+.stack-panel{max-height:none;height:auto;min-height:min(640px,calc(100svh - 190px))}
+@media(max-width:760px){.mood-icon{width:48px;height:48px}.mood-status{font-size:11px;bottom:10px}.mood-controls button{font-size:13px;padding:9px 11px}.mood-caption{font-size:17px}.stack-copy>p:not(.eyebrow){font-size:17px!important}.stack-copy ul{font-size:15px!important}.hero-description{font-size:17px!important}}
+.mood-icon[hidden]{display:none!important}
+/* The signup section's eyes blink now and then (twice in a row every third time) */
+.signup-decoration i{transform-origin:50% 50%;animation:pillblink 7s infinite}
+@keyframes pillblink{0%,30%,34%,62%,66%,69%,73%,100%{transform:scaleY(1)}32%,64%,71%{transform:scaleY(.08)}}
+@media(prefers-reduced-motion:reduce){.signup-decoration i{animation:none}}
+.how-specs .in-box{font-size:18px;margin-top:14px}
+
+/* Live vs preview: app.js adds .is-live on vistello.app and meetvistello.com */
+html.is-live .preview-only{display:none!important}
+html:not(.is-live) .live-only{display:none!important}
+
+/* Readability pass (Nov 28): no more eye tests. Labels people are meant to read get real sizes;
+   text that is part of an illustration (window titles, the device face, sample cards) keeps its own size. */
+.eyebrow,.hero-copy .eyebrow,.stack-panel .eyebrow,.feature-nav .eyebrow,.stack-intro .eyebrow{font-size:15px!important;letter-spacing:.12em;line-height:1.5}
+.eyebrow .availability,.availability{font-size:14px!important;letter-spacing:0;padding:3px 11px;vertical-align:middle}
+.art-credit,.scene-caption span:last-child,.art-bottom>span,.stage-label span{font-size:13px!important;letter-spacing:.08em}
+.hero-peek figcaption{font-size:11px!important;letter-spacing:.04em;white-space:nowrap}
+.style-preview figcaption,#style-caption{font-size:14px!important}
+.updates-list span{font-size:13px!important}
+.place-link span{font-size:13px!important}
+.place figcaption span{font-size:14px!important}
+.source-note a.underlined,.stack-copy a.underlined{font-size:15px!important}
+.style-controls button,.mood-controls button{font-size:15px!important}
+.story-chapters button{font-size:15px!important}
+.text-button{font-size:14px!important}
+.motion-toggle{font-size:14px!important}
+.email-row .button{font-size:16px!important}
+.lab-card a,.lab-note{font-size:14px!important}
+.footer-bottom,.footer-bottom a,.footer-bottom span{font-size:14px!important}
+.fineprint{font-size:15px!important}
+.site-header nav>a:not(.button){font-size:15px}
+.stack-copy span>small{font-size:12px!important}
+.ms-tag{font-size:12px!important}
+/* the eye caption sits under its buttons (it had been pinned to the bottom of the first screen) */
+.eyes-demo .mood-caption{position:static;font-family:inherit}
+.intro-strip .wrap>span{font-size:15px!important;max-width:240px;color:var(--ink)}
+@media(max-width:760px){
+ .intro-strip .wrap>span{font-size:14px!important;max-width:none}
+ .eyebrow,.hero-copy .eyebrow,.stack-panel .eyebrow,.feature-nav .eyebrow,.stack-intro .eyebrow{font-size:14px!important;letter-spacing:.1em}
+ .eyebrow .availability,.availability{font-size:13px!important}
+ .art-credit,.scene-caption span:last-child,.art-bottom>span,.stage-label span{font-size:12px!important;letter-spacing:.06em}
+ .hero-peek figcaption{display:none}
+ .m-hide{display:none}
+ .stage-label span,.art-bottom>span{font-size:11px!important;letter-spacing:.05em}
+ .style-controls button,.mood-controls button,.story-chapters button{font-size:14px!important}
+ .feature-nav nav a{font-size:14px!important}
+ .motion-toggle{font-size:13px!important}
+ .email-row .button{font-size:15px!important}
+ .fineprint{font-size:14px!important}
+ .offer{font-size:16px!important}
+ .footer-top p{font-size:15px!important}
+ .site-header .button.small{font-size:14px!important}
+ .hello-note span,.hello-note strong{font-size:12px!important}
+ .ms-tag{font-size:11px!important}
+}
+
+/* Make it yours: the "+3 more" chip and the note that follows the chosen palette */
+.day-visual .style-controls{position:relative}
+.style-controls .style-more{border-style:dashed!important;color:var(--ink)}
+.style-controls .style-more[aria-pressed=true]{background:#e4efe6!important;color:var(--ink)!important;border-style:solid!important}
+.more-dots{display:flex}.more-dots i{width:13px;height:13px;border-radius:50%;border:1.5px solid #fafcf9;margin-left:-5px;display:block}
+.more-dots i:first-child{margin-left:0;background:#cfe3ee}.more-dots i:nth-child(2){background:#a9c9a0}.more-dots i:nth-child(3){background:linear-gradient(135deg,#111 50%,#fff 50%);border-color:#899d91}
+.palette-tip{position:absolute;left:0;top:0;z-index:4;width:min(270px,100%);padding:9px 12px 10px;border-radius:12px;background:rgba(35,72,62,.30);-webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px);color:#112b24;border:1px solid rgba(35,72,62,.25);box-shadow:0 14px 30px #23483e30;pointer-events:none;transition:transform .5s cubic-bezier(.3,.7,.2,1);--arrow:40px}
+.palette-tip::before{content:"";position:absolute;top:-6px;left:calc(var(--arrow) - 6px);width:12px;height:12px;background:rgba(35,72,62,.30);clip-path:polygon(0 0,100% 0,0 100%);transform:rotate(45deg);border-radius:2px}
+.tip-kicker{display:block;font:12px/1.4 "Courier New",monospace;letter-spacing:.1em;color:#6e2f51;font-weight:bold;margin-bottom:4px}
+.tip-text{display:block;font-size:14px;line-height:1.4;font-weight:600;transition:opacity .16s}
+.palette-tip.swap .tip-text{opacity:0}
+@media(prefers-reduced-motion:reduce){.palette-tip{transition:none}}
+@media(max-width:760px){.palette-tip{width:min(290px,100%)}.tip-text{font-size:14px}}
+.palette-tip.on-dark{background:rgba(17,43,36,.55);border-color:rgba(250,252,249,.3);color:#f4f8f5;transition:transform .5s cubic-bezier(.3,.7,.2,1),background .3s,color .3s}
+.palette-tip.on-dark .tip-kicker{color:#ffe3f0}.palette-tip.on-dark .tip-kicker,.palette-tip.on-dark .tip-text{text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.palette-tip.on-dark::before{background:rgba(17,43,36,.55)}
+
+/* Signup incentive: first shot at the lowest price */
+.offer{font-size:18px!important;margin:14px 0 4px}
+.offer-sub{font-size:16px!important;line-height:1.5;color:var(--muted);margin:0 0 8px;max-width:520px}
+.price-ladder{list-style:none;padding:0;margin:26px 0 8px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:760px;align-items:end}
+.price-ladder li{background:#fafcf9;border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.35;color:#23483e;box-shadow:0 6px 16px #5c354514;position:relative}
+.price-ladder li span{display:block;font:bold 12px/1.4 "Courier New",monospace;letter-spacing:.1em;color:#7d3b5e;margin-bottom:4px}
+.price-ladder .tier-1{background:#23483e;color:#f2f7f3;padding-top:30px}
+.price-ladder .tier-1 span{color:#f3cde0}
+.price-ladder .tier-2{padding-top:22px}.price-ladder .tier-3{padding-top:16px}.price-ladder .tier-4{opacity:.75}
+.ladder-note{font-size:14px!important;color:#3d594c;margin:6px 0 22px}
+@media(max-width:760px){.price-ladder{grid-template-columns:1fr 1fr}.price-ladder li{font-size:14px}.offer{font-size:17px!important}.offer-sub{font-size:15px!important}}
+.signup-section .wrap>p:not(.eyebrow):not(.ladder-note){max-width:640px}
+.signup-section .wrap>p.urgent-line:not(.eyebrow){font-size:clamp(1.4rem,2.4vw,2rem)!important;line-height:1.2;letter-spacing:-.02em;color:#6e2f51;margin:14px 0 12px;font-weight:600}
+
+/* More sides to come: invite ideas */
+.wish-box{margin-top:34px;padding:22px 24px;border-radius:16px;background:#f3e5ec;border:1px solid #e3cbd8;max-width:460px}
+.updates-section .wish-box .wish-title{font-size:22px!important;letter-spacing:-.02em;color:var(--ink)!important;margin:0 0 6px}
+.updates-section .wish-box .wish-text{font-size:16px!important;line-height:1.5;color:#4b3f48!important;margin:0 0 16px}
+.wish-button{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-size:15px;text-decoration:none}
+.wish-mail{display:block;margin-top:10px;font-size:14px;color:#5b4b55;user-select:all}
+.price-ladder li b{display:block;font-size:22px;letter-spacing:-.02em;line-height:1.15;margin-bottom:3px;color:inherit}.price-ladder .tier-1 b{font-size:26px}
+@media(max-width:760px){.price-ladder li b{font-size:19px}.price-ladder .tier-1 b{font-size:21px}}
+.price-ladder{grid-template-columns:1.25fr 1fr 1fr 1fr;max-width:900px}
+@media(max-width:760px){.price-ladder{grid-template-columns:1fr 1fr}}

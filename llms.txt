@@ -1,0 +1,17 @@
+# Vistello
+
+> Vistello is a touchscreen desk companion (7-inch and 10.1-inch) that sits beside your monitor and shows your weather, live trains, flights overhead, the tide, your cameras and your AI agents, using a free app on your computer over Wi-Fi. Coming to Kickstarter.
+
+Vistello is made by ImaginaDev LLC. It works with a free companion app on Windows today, with a Mac app planned for launch. There is no subscription and no Vistello account; it talks only to your computer on your home network, and the device has no camera. Two sizes: 7-inch and 10.1-inch (1024 x 600). Pricing is announced before the Kickstarter campaign; the first backers save up to 40% off the planned retail price.
+
+## Pages
+
+- [Vistello home](https://vistello.app/): what Vistello shows (weather and radar, live transit in 14 cities, flights overhead, tides, AI agent status, cameras and doorbell, home-lab tiles; surf and snow forecasts in development), how it connects, the FAQ and the launch list.
+- [Privacy](https://vistello.app/privacy.html): what the website and the email list collect.
+- [Terms](https://vistello.app/terms.html): terms of use for the website.
+- [Data sources](https://vistello.app/credits.html): the weather, transit, flight, tide and map data Vistello uses, with credits.
+
+## Contact
+
+- Email: info@imaginadev.com
+- Social: https://www.facebook.com/meetvistello, https://www.instagram.com/meetvistello, https://www.tiktok.com/@meetvistello, https://www.youtube.com/@meetvistello, https://www.pinterest.com/meetvistello
