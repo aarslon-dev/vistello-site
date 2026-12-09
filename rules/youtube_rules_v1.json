@@ -1,0 +1,160 @@
+{
+  "schema": "youtube.rules.v1",
+  "version": 2,
+  "published_at": "2026-12-08",
+  "payout": {
+    "day": 21,
+    "label": "PAID ABOUT {date}"
+  },
+  "labels": {
+    "subscribers": "Subscribers",
+    "qualified_watch_hours_365d": "Watch hours, 12 months",
+    "shorts_views_90d": "Shorts views, 90 days",
+    "public_uploads_90d": "Public uploads, 90 days"
+  },
+  "programs": [
+    {
+      "id": "partner_program",
+      "name": "Partner Program",
+      "groups": [
+        {
+          "kind": "all",
+          "rows": [
+            {
+              "metric": "subscribers",
+              "goal": 1000,
+              "window_days": null,
+              "valid_from": null,
+              "valid_until": null,
+              "announced": null,
+              "description": "1,000 subscribers",
+              "source_url": "https://support.google.com/youtube/answer/72851"
+            }
+          ]
+        },
+        {
+          "kind": "any",
+          "rows": [
+            {
+              "metric": "qualified_watch_hours_365d",
+              "goal": 4000,
+              "window_days": 365,
+              "valid_from": null,
+              "valid_until": "2027-01-31",
+              "announced": null,
+              "description": "Public watch hours on long videos in the last 12 months",
+              "source_url": "https://support.google.com/youtube/answer/72851"
+            },
+            {
+              "metric": "qualified_watch_hours_365d",
+              "goal": 8000,
+              "window_days": 365,
+              "valid_from": "2027-02-01",
+              "valid_until": null,
+              "announced": "2026-08-10",
+              "description": "Public watch hours on long videos in the last 12 months",
+              "source_url": "https://support.google.com/youtube/answer/72851"
+            },
+            {
+              "metric": "shorts_views_90d",
+              "goal": 10000000,
+              "window_days": 90,
+              "valid_from": null,
+              "valid_until": "2027-01-31",
+              "announced": null,
+              "description": "Public Shorts views in the last 90 days",
+              "source_url": "https://support.google.com/youtube/answer/72851"
+            },
+            {
+              "metric": "shorts_views_90d",
+              "goal": 20000000,
+              "window_days": 90,
+              "valid_from": "2027-02-01",
+              "valid_until": null,
+              "announced": "2026-08-10",
+              "description": "Public Shorts views in the last 90 days",
+              "source_url": "https://support.google.com/youtube/answer/72851"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fan_funding",
+      "name": "Fan Funding",
+      "groups": [
+        {
+          "kind": "all",
+          "rows": [
+            {
+              "metric": "subscribers",
+              "goal": 500,
+              "window_days": null,
+              "valid_from": null,
+              "valid_until": null,
+              "announced": null,
+              "description": "500 subscribers",
+              "source_url": "https://support.google.com/youtube/answer/13429240"
+            },
+            {
+              "metric": "public_uploads_90d",
+              "goal": 3,
+              "window_days": 90,
+              "valid_from": null,
+              "valid_until": null,
+              "announced": null,
+              "description": "3 public uploads in the last 90 days",
+              "source_url": "https://support.google.com/youtube/answer/13429240"
+            }
+          ]
+        },
+        {
+          "kind": "any",
+          "rows": [
+            {
+              "metric": "qualified_watch_hours_365d",
+              "goal": 3000,
+              "window_days": 365,
+              "valid_from": null,
+              "valid_until": null,
+              "announced": null,
+              "description": "Public watch hours on long videos in the last 12 months",
+              "source_url": "https://support.google.com/youtube/answer/13429240"
+            },
+            {
+              "metric": "shorts_views_90d",
+              "goal": 3000000,
+              "window_days": 90,
+              "valid_from": null,
+              "valid_until": null,
+              "announced": null,
+              "description": "Public Shorts views in the last 90 days",
+              "source_url": "https://support.google.com/youtube/answer/13429240"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shorts_revenue",
+      "name": "Shorts ad revenue",
+      "groups": [
+        {
+          "kind": "any",
+          "rows": [
+            {
+              "metric": "shorts_views_90d",
+              "goal": 10000000,
+              "window_days": 90,
+              "valid_from": "2027-02-01",
+              "valid_until": null,
+              "announced": "2026-08-10",
+              "description": "Shorts earn ad revenue only above {goal} Shorts views in the last 90 days",
+              "source_url": "https://support.google.com/youtube/answer/12843009"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
