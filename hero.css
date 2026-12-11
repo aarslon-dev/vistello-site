@@ -1,0 +1,27 @@
+/* Hero: the design render of Vistello on a desk, and the "why not your phone" answer. Dec 11, 2026. */
+.hero{align-items:center}
+.hero h2{font-size:clamp(1.5rem,2.3vw,2.1rem);line-height:1.2;max-width:22ch;text-wrap:balance}
+.hero-render{margin:0;min-width:0;display:flex;flex-direction:column;gap:10px}
+.hero-render video.clip{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:22px;background:#eef0ec;box-shadow:0 24px 60px #23483e1f,0 2px 6px #23483e14}
+.hero-render figcaption{display:flex;justify-content:space-between;gap:12px;font:11px/1.4 "Courier New",monospace;letter-spacing:.1em;color:var(--muted);padding-inline:6px}
+
+.why-phone{padding-block:90px 70px}
+.why-phone h2{font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.03em;margin-bottom:40px;text-wrap:balance}
+.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.why-grid>div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 26px 26px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.why-num{font:12px/1 "Courier New",monospace;letter-spacing:.12em;color:var(--eucalyptus);font-weight:bold}
+.why-grid h3{font-size:1.4rem;letter-spacing:-.02em;line-height:1.25;margin:4px 0 0;color:var(--ink)}
+.why-grid p{font-size:1.05rem;line-height:1.6;color:var(--muted);margin:0}
+
+@media(max-width:1100px){.why-grid{gap:14px}.why-grid>div{padding:22px 20px}}
+@media(max-width:760px){
+  .hero{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hero-copy{display:contents}
+  .hero-copy>.eyebrow{order:0}.hero-copy>h1{order:1}.hero-copy>h2{order:2}
+  .hero-render{order:3;margin:6px 0 26px}
+  .hero-copy>.hero-description{order:4}.hero-copy>form{order:5}
+  .hero-render video.clip{border-radius:16px}
+  .hero-render figcaption{font-size:10px}
+  .why-phone{padding-block:56px 40px}
+  .why-grid{grid-template-columns:1fr}
+}
