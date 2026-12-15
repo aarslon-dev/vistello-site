@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A weather display for your desk, with live radar · Vistello</title>
+<meta name="description" content="Vistello, a touchscreen desk companion, shows your weather the way you feel it: live radar, the next 12 hours on a dial, hour by hour, the week ahead and severe weather alerts, for home or anywhere you're headed.">
+<link rel="canonical" href="https://vistello.app/weather/">
+<meta name="theme-color" content="#fafcf9">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Vistello"><meta property="og:url" content="https://vistello.app/weather/">
+<meta property="og:title" content="See the weather. Feel the day."><meta property="og:description" content="Live radar, a twelve-hour dial, hour by hour and the week ahead, on a screen beside your monitor.">
+<meta property="og:image" content="https://vistello.app/media/06-toppi-scenes.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://vistello.app/media/06-toppi-scenes.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/motion.css"><link rel="stylesheet" href="/brand.css">
+<script src="/app.js" defer></script><script src="/motion.js" defer></script>
+<style>
+.fp-hero{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center;padding-block:56px 40px}
+.fp-hero h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.02;margin:.2em 0 .35em}
+.fp-hero .lead{font-size:1.15rem;line-height:1.55;max-width:34em}
+.fp-screen{border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(35,72,62,.18);background:#23483e;padding:10px}
+.fp-screen img,.fp-screen video{display:block;width:100%;height:auto;border-radius:10px}
+.fp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;padding-block:24px 56px}
+.fp-card h3{margin:.9em 0 .3em;font-size:1.35rem}
+.fp-card p{line-height:1.55}
+.fp-list{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:8px 0 56px;list-style:none;margin:0}
+.fp-list li{border-top:2px solid #c4dec7;padding-top:14px;line-height:1.5}
+.fp-list b{display:block;margin-bottom:4px}
+.fp-note{font-size:.92rem;opacity:.8;padding-bottom:40px}
+.fp-crumbs{font-size:.85rem;letter-spacing:.06em;padding-top:28px}
+.fp-why{padding-block:24px 8px}
+.fp-why h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin:.2em 0 .4em}
+.fp-why-lead{font-size:1.15rem;line-height:1.55;max-width:40em;margin-bottom:28px}
+.fp-crumbs a{color:inherit}
+@media (max-width:820px){.fp-hero,.fp-grid{grid-template-columns:1fr}.fp-list{grid-template-columns:1fr}}
+.fp-see{padding-block:24px 48px}
+.fp-feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin:18px 0 22px}
+.fp-feat{min-width:0}
+.fp-feat figure{margin:0 0 14px;border-radius:14px;overflow:hidden;border:1.5px solid #c4dec7;background:#e6efe7;aspect-ratio:10/7}
+.fp-feat video,.fp-feat img{display:block;width:100%;height:100%;object-fit:cover}
+.fp-feat h3{font-family:inherit;font-size:1.12rem;font-weight:650;letter-spacing:0;margin:0 0 6px;line-height:1.3}
+.fp-feat p{margin:0;font-size:.98rem;line-height:1.55;opacity:.85}
+.fp-pending{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;opacity:.6;border:2px dashed #a9c9ae;border-radius:12px;box-sizing:border-box}
+@media (max-width:900px){.fp-feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fp-feats{grid-template-columns:1fr}}
+.fp-metros{padding-block:24px 40px}
+.fp-metros h2{margin:6px 0 22px}
+.fp-metro-grid{display:grid;gap:26px}
+.fp-metro-group h3{font-family:inherit;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;opacity:.7}
+.fp-metro-group ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.fp-metro-group li{border:1.5px solid #c4dec7;border-radius:12px;padding:10px 14px;display:grid;gap:2px}
+.fp-metro-group li b{font-size:1.02rem}
+.fp-metro-group li span{font-size:.9rem;opacity:.8}
+.fp-metro-group li i{font-style:normal;font-size:.78rem;letter-spacing:.04em;margin-top:4px;justify-self:start;border-radius:999px;padding:2px 9px}
+.st-live{background:#d9eedd}.st-part{background:#eef0d6}.st-key{background:#e9e6f0}
+.fp-loc{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin:-4px 0 4px}
+.fp-feat figure{position:relative}
+@media (max-width:900px){.fp-metro-group ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.fp-metro-group ul{grid-template-columns:1fr}}
+</style><style>.fp-loc-dark{background:rgba(255,255,255,.92)}.fp-feat figure.dark{background:#0b1a1f;border-color:#0b1a1f}.fp-feat figure.light{background:#e4edf1}.fp-feat figure img.contain{object-fit:contain}.fp-feat figure.dark img.contain{object-fit:contain;padding:14px;box-sizing:border-box}.fp-coverage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 18px}.fp-coverage div{border:1.5px solid #c4dec7;border-radius:12px;padding:14px 16px;min-width:0}.fp-coverage b{display:block;font-size:1.02rem;margin-bottom:4px}.fp-coverage span{font-size:.93rem;line-height:1.5;opacity:.85}@media (max-width:820px){.fp-coverage{grid-template-columns:1fr}}</style>
+<style>.fp-coverage{grid-template-columns:repeat(4,minmax(0,1fr))}@media (max-width:900px){.fp-coverage{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:520px){.fp-coverage{grid-template-columns:1fr}}.fp-feat figure.light{background:#eef3ee}.fp-feat figure{aspect-ratio:1024/600}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Vistello", "item": "https://vistello.app/"}, {"@type": "ListItem", "position": 2, "name": "Weather", "item": "https://vistello.app/weather/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where does the forecast come from?", "acceptedAnswer": {"@type": "Answer", "text": "From the US National Weather Service and MET Norway, one of the world's leading open weather services. The source is credited on screen."}}, {"@type": "Question", "name": "Does it work outside the US?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Forecasts work anywhere in the world: hourly up to 10 days ahead and daily up to 11. Live radar covers the US, Canada and Europe; elsewhere Vistello shows the forecast rain instead."}}, {"@type": "Question", "name": "Will it warn me about severe weather?", "acceptedAnswer": {"@type": "Answer", "text": "In the US and Canada, official weather alerts show up on Vistello as they're issued."}}, {"@type": "Question", "name": "Can I check the weather somewhere else?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Save the places you care about, like a trip, family in another city or a weekend spot, and switch between them on the screen."}}, {"@type": "Question", "name": "Who is Toppi?", "acceptedAnswer": {"@type": "Answer", "text": "Toppi is Vistello's snow leopard cub. Switch Toppi's weather on and Toppi shows what to wear for the weather right now and the hours ahead. It's optional."}}, {"@type": "Question", "name": "Does Vistello need a phone to work?", "acceptedAnswer": {"@type": "Answer", "text": "No. A free app on your computer gathers the weather and sends it to Vistello over your home Wi-Fi."}}]}</script>
+</head><body>
+<header class="site-header"><a class="wordmark" href="/" aria-label="Vistello home"><img class="logo-full" src="/assets/vistello-logo-final.svg" alt="Vistello" width="168" height="42"></a><nav aria-label="Main navigation"><a href="/#features">Explore</a><a href="/#how">How it works</a><a class="button small" href="#signup">Join the list</a></nav></header>
+<main id="top">
+<div class="wrap fp-crumbs"><a href="/">VISTELLO</a> / WEATHER</div>
+
+<section class="wrap fp-hero">
+<div><p class="eyebrow">WEATHER &amp; SKY <span class="availability">Working today on the prototype</span></p>
+<h1>See the weather. Feel the day.</h1>
+<p class="lead">Live radar, the next twelve hours on a dial, and forecasts for home or anywhere you're headed. A glance tells you whether to grab the umbrella, without opening a single app.</p>
+<p><a class="button" href="#signup">Join the list</a></p></div>
+<figure class="fp-screen"><video class="clip" muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/06-toppi-scenes.webp" width="1024" height="600" aria-label="Vistello's twelve-hour weather dial for London: the next hours around the clock face, with wind, humidity, UV and rain beside it"><source src="/media/06-toppi-scenes.mp4" type="video/mp4"><source src="/media/06-toppi-scenes.webm" type="video/webm"></video><figcaption class="fp-note" style="padding:8px 4px 0;color:#eef5ef">The twelve-hour dial, London demo, real MET Norway forecast.</figcaption></figure>
+</section>
+
+<section class="wrap fp-why"><p class="eyebrow">A DIFFERENT WAY TO SEE THE FORECAST</p>
+<h2>Not a list of numbers.<br>The day itself.</h2>
+<p class="fp-why-lead">Weather apps give you rows of temperatures and percentages to decode. Vistello draws the day: the next twelve hours around a clock face, the sky changing from dawn to night, the rain moving across your map. You read it the way you'd look out the window.</p>
+</section>
+
+<section class="wrap fp-see"><p class="eyebrow">WHAT YOU SEE</p>
+<div class="fp-feats"><article class="fp-feat"><figure class=""><video muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/02-map-us.webp" aria-label="Radar over the US Northeast with warnings and advisories drawn on the map"><source src="/media/02-map-us.mp4" type="video/mp4"><source src="/media/02-map-us.webm" type="video/webm"></video></figure><span class="fp-loc">US Northeast</span><h3>Live radar, alerts and fronts</h3><p>Rain and snow moving across a map of your region, with the next hours of forecast radar, severe weather warnings and, in the US, fronts and advisories drawn in.</p></article><article class="fp-feat"><figure class="dark"><video muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/70-weather-home.webp" aria-label="The home screen weather card next to a globe lit by the sun and the clock"><source src="/media/70-weather-home.mp4" type="video/mp4"><source src="/media/70-weather-home.webm" type="video/webm"></video></figure><span class="fp-loc">New York demo</span><h3>Weather beside the time</h3><p>Your weather on the home screen, next to a globe lit by the real sun, with sunrise and sunset marked, and the next few hours below.</p></article><article class="fp-feat"><figure class="dark"><video muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/15-hourly.webp" aria-label="The hourly forecast as a strip of sky with temperature, rain and wind"><source src="/media/15-hourly.mp4" type="video/mp4"><source src="/media/15-hourly.webm" type="video/webm"></video></figure><span class="fp-loc">Design render · sample forecast</span><h3>Hour by hour</h3><p>The next hours as a strip of sky, from dawn to dusk to night, with temperature, rain, wind and cloud. Tap an hour to read it.</p></article><article class="fp-feat"><figure class="dark"><video muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/16-daily.webp" aria-label="The seven-day forecast with highs, lows and rain for each day"><source src="/media/16-daily.mp4" type="video/mp4"><source src="/media/16-daily.webm" type="video/webm"></video></figure><span class="fp-loc">Design render · sample forecast</span><h3>The week ahead</h3><p>Each day's highs and lows, its rain and how the day plays out, so you can plan the weekend at a glance.</p></article><article class="fp-feat"><figure class="dark"><img src="/media/17-outlook.webp" alt="A map of the US showing a warmer than normal December in the east" loading="lazy"></figure><span class="fp-loc">Design render · sample forecast</span><h3>Weeks and months ahead</h3><p>In the US, the official outlooks for the weeks and months to come: warmer or colder, wetter or drier than normal.</p></article><article class="fp-feat"><figure class="light"><video muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/20-toppi-rain.webp" aria-label="Toppi in a raincoat with an umbrella, with the rain forecast and what to wear"><source src="/media/20-toppi-rain.mp4" type="video/mp4"><source src="/media/20-toppi-rain.webm" type="video/webm"></video></figure><span class="fp-loc">New York</span><h3>Toppi dresses for the weather</h3><p>Our snow leopard cub shows what to wear right now and for the hours ahead: rain boots, an umbrella, a warm hat. Optional, and yours to switch on.</p></article></div>
+<p class="fp-note">Every view names its data source. Each clip is labeled with where it was recorded; design renders show the final look with a sample forecast and will be replaced by recordings from the prototype.</p>
+</section>
+
+<section class="wrap fp-metros" id="coverage"><p class="eyebrow">WHERE IT WORKS</p>
+<h2>Home, or anywhere you're headed.</h2>
+<div class="fp-coverage"><div><b>Forecasts</b><span>Anywhere in the world: hourly up to 10 days ahead, daily up to 11.</span></div><div><b>Live radar</b><span>The US, Canada and Europe. Elsewhere, the forecast rain on the map.</span></div><div><b>Weather alerts</b><span>The US and Canada, as they're issued.</span></div><div><b>US extras</b><span>Monthly and seasonal outlooks, fronts and sea temperature on the map.</span></div></div>
+<p class="fp-note">Forecasts from the US National Weather Service and MET Norway. Radar from NOAA, Environment Canada and EUMETNET OPERA. <a href="/credits.html">Data sources</a></p>
+</section>
+
+<section class="faq-section section wrap" id="faq"><div><p class="eyebrow">WEATHER QUESTIONS</p><h2>Before you<br>head out.</h2></div><div class="faq-list">
+<details><summary>Where does the forecast come from?</summary><p>In the US, from the National Weather Service. Everywhere else, from MET Norway, one of the world&#x27;s leading open weather services. Both are credited on screen.</p></details><details><summary>Does it work outside the US?</summary><p>Yes. Forecasts work anywhere in the world: hourly up to 10 days ahead and daily up to 11. Live radar covers the US, Canada and Europe; elsewhere Vistello shows the forecast rain instead.</p></details><details><summary>Will it warn me about severe weather?</summary><p>In the US and Canada, official weather alerts show up on Vistello as they&#x27;re issued, and you choose which ones should catch your attention.</p></details><details><summary>Can I check the weather somewhere else?</summary><p>Yes. Save the places you care about, like a trip, family in another city or a weekend spot, and switch between them on the screen.</p></details><details><summary>Who is Toppi?</summary><p>Toppi is Vistello&#x27;s snow leopard cub. Switch Toppi&#x27;s weather on and Toppi shows what to wear for the weather right now and the hours ahead. It&#x27;s optional.</p></details><details><summary>Does Vistello need a phone to work?</summary><p>No. A free app on your computer gathers the weather and sends it to Vistello over your home Wi-Fi.</p></details>
+</div></section>
+
+<section class="signup-section" id="signup"><div class="wrap"><p class="eyebrow">EARLY-BIRD PRICING</p><h2>The whole day,<br>at a glance<span>.</span></h2><p>Vistello is getting ready for Kickstarter. Subscribers get the campaign link before anyone else, along with progress and the launch date.</p><form class="signup-form" aria-label="Get Vistello launch updates"><label class="sr-only" for="footer-email">Email address</label><div class="email-row"><input id="footer-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required><button class="button dark-button" type="submit">Notify me first</button></div><div class="honeypot" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div><p class="offer">We’ll email you the moment early-bird spots open.</p><p class="fineprint">No spam. One email a week at most. Unsubscribe any time.</p><p class="form-message" role="status"></p></form><p style="margin-top:28px"><a href="/#features">See everything else Vistello shows →</a></p></div></section>
+</main>
+<footer class="site-footer wrap"><div class="footer-top"><a class="wordmark" href="/"><img class="logo-full" src="/assets/vistello-logo-final.svg" alt="Vistello" width="168" height="42"></a><p>A little presence. A wider view.</p></div><div class="footer-bottom"><span>Made by <a href="https://imaginadev.com">ImaginaDev</a> · © 2026 ImaginaDev LLC</span><a href="mailto:info@imaginadev.com">info@imaginadev.com</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/credits.html">Data sources</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e7749627d72846abbfeec7f2eab539fe"}'></script>
+</body></html>
