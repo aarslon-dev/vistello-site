@@ -130,3 +130,10 @@ html:not(.is-live) .live-only{display:none!important}
 /* Dec 15: links inside running text must look like links */
 .faq-list details p a,.fp-note a,.source-note a,.fp-why-lead a,.lead a,.gnote a{color:#23483e;font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
 .faq-list details p a:hover,.fp-note a:hover,.source-note a:hover{color:#96456f}
+
+/* Dec 15: social links in the footer */
+.social{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+.social span{font:bold 11px/1.4 "Courier New",monospace;letter-spacing:.1em;text-transform:uppercase;color:#5d6d64;margin-right:4px}
+.social a{width:40px;height:40px;border-radius:50%;border:1.5px solid #c4dec7;display:grid;place-items:center;color:#23483e;background:#fff;transition:transform .15s,border-color .15s,color .15s}
+.social a:hover{transform:translateY(-2px);border-color:#23483e;color:#96456f}
+@media (max-width:560px){.social span{flex-basis:100%;margin-bottom:2px}}
