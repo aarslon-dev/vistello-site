@@ -7,7 +7,8 @@
     { id: "tides", name: "Tides", href: "/tides/", icon: "tide" },
     { id: "agents", name: "AI agents", href: "/agents/", icon: "agents" },
     { id: "cameras", name: "Cameras & doorbell", href: null, icon: "cameras" },
-    { id: "outdoors", name: "Surf & snow", href: null, icon: "surf" }
+    { id: "outdoors", name: "Surf & snow", href: null, icon: "surf" },
+    { id: "puzzles", name: "Daily puzzles", href: "/#games", icon: "puzzles", soon: true }
   ];
   var COMPARE = [
     { name: "Vistello vs Avioframe", note: "Flight displays", href: "/vs/avioframe/", icon: "flights" }
@@ -26,6 +27,7 @@
     "a.ql-tile:hover{border-color:#23483e;transform:translateY(-2px)}a.ql-tile{transition:transform .15s,border-color .15s}" +
     ".ql-tile img{width:64px;height:64px}.ql-tile.here{border-color:#23483e;background:#eef5ef}" +
     ".ql-tile.soon{opacity:.55;cursor:default}.ql-tile.soon img{filter:grayscale(1)}" +
+    ".ql-tile.soonlink img{opacity:.8}" +
     ".ql-tile small{font:10px/1.3 'Courier New',monospace;letter-spacing:.08em;text-transform:uppercase;color:#6a7a71}" +
     ".ql-sub{font:bold 11px/1.4 'Courier New',monospace;letter-spacing:.12em;color:#5d6d64;margin:16px 0 8px}" +
     ".ql-cmps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}" +
@@ -59,7 +61,8 @@
     var cur = here(), tiles = "";
     PAGES.forEach(function (p) {
       var img = '<img src="/assets/quick/' + p.icon + '.webp" alt="" width="64" height="64">';
-      if (p.href) tiles += '<a class="ql-tile' + (p.id === cur ? " here" : "") + '" href="' + p.href + '">' + img + "<span>" + p.name + "</span></a>";
+      if (p.href && p.soon) tiles += '<a class="ql-tile soonlink" href="' + p.href + '">' + img + "<span>" + p.name + "</span><small>Coming soon</small></a>";
+      else if (p.href) tiles += '<a class="ql-tile' + (p.id === cur ? " here" : "") + '" href="' + p.href + '">' + img + "<span>" + p.name + "</span></a>";
       else tiles += '<div class="ql-tile soon" aria-disabled="true">' + img + "<span>" + p.name + "</span><small>Coming soon</small></div>";
     });
     var cmp = "";
