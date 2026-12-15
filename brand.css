@@ -140,3 +140,12 @@ html:not(.is-live) .live-only{display:none!important}
 
 /* More from ImaginaDev (Dec 15) */
 .games-band{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;padding-block:0 90px}.games-band h2{font-size:2.5rem}.games-band p:not(.eyebrow){font-size:14px;color:var(--muted)}.games{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.game{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:16px 6px;border:1px solid var(--line);border-radius:16px;background:#fff}.game img{width:64px;height:64px;border-radius:15px}.game b{font-size:13px}.game span{font:9px/1.3 "Courier New",monospace;color:#657467;text-transform:uppercase;letter-spacing:.04em}.game:hover{border-color:#23483e}@media(max-width:900px){.games-band{grid-template-columns:1fr;gap:20px}.games{grid-template-columns:repeat(3,1fr)}}
+.games-wrap{display:flex;flex-direction:column;gap:12px}.games-note{font-size:12px!important;color:var(--muted);margin:0}
+.gq-veil{position:fixed;inset:0;z-index:1000;background:rgba(18,30,26,.35);display:flex;align-items:center;justify-content:center;padding:24px max(16px,env(safe-area-inset-left,0px))}.gq-veil[hidden]{display:none}
+.gq-card{position:relative;background:#fff;border-radius:20px;padding:28px;width:min(360px,100%);text-align:center;box-shadow:0 20px 60px rgba(18,30,26,.25)}
+.gq-x{position:absolute;top:10px;right:12px;width:40px;height:40px;border:0;background:none;font-size:26px;color:#23483e;cursor:pointer}
+.gq-head{display:flex;align-items:center;gap:14px;text-align:left}.gq-head img{border-radius:15px}.gq-head b{display:block;font-size:20px;color:#192521}.gq-head span{font:11px/1.4 "Courier New",monospace;color:#657467;text-transform:uppercase;letter-spacing:.04em}
+.gq-card>p{font-size:14px;color:var(--muted);margin:16px 0 8px;text-align:left}
+.gq-qr{width:200px;height:200px;margin:8px auto 0;border:1px solid var(--line);border-radius:12px}
+.gq-card .gq-scan{text-align:center;font-size:13px;margin:10px 0 16px}
+.gq-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:8px;background:#23483e;color:#fff;font-weight:bold;font-size:14px}.gq-btn:hover{background:#2f5d50}
