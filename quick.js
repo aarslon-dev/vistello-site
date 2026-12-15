@@ -9,6 +9,9 @@
     { id: "cameras", name: "Cameras & doorbell", href: null, icon: "cameras" },
     { id: "outdoors", name: "Surf & snow", href: null, icon: "surf" }
   ];
+  var COMPARE = [
+    { name: "Vistello vs Avioframe", note: "Flight displays", href: "/vs/avioframe/", icon: "flights" }
+  ];
   var css = "" +
     ".ql-row{display:flex;align-items:center;gap:12px;padding-top:22px}.ql-row+.fp-crumbs{padding-top:14px}.ql-row span{font:bold 11px/1.4 'Courier New',monospace;letter-spacing:.12em;color:#23483e;cursor:pointer}" +
     ".ql-btn{width:46px;height:46px;border-radius:12px;border:1.5px solid #c4dec7;background:#fff;display:grid;place-items:center;padding:0;cursor:pointer;flex-shrink:0}" +
@@ -24,6 +27,13 @@
     ".ql-tile img{width:64px;height:64px}.ql-tile.here{border-color:#23483e;background:#eef5ef}" +
     ".ql-tile.soon{opacity:.55;cursor:default}.ql-tile.soon img{filter:grayscale(1)}" +
     ".ql-tile small{font:10px/1.3 'Courier New',monospace;letter-spacing:.08em;text-transform:uppercase;color:#6a7a71}" +
+    ".ql-sub{font:bold 11px/1.4 'Courier New',monospace;letter-spacing:.12em;color:#5d6d64;margin:16px 0 8px}" +
+    ".ql-cmps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}" +
+    ".ql-cmp{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;border:1.5px solid #dbe8dd;background:#fff;color:#192521;min-width:0;transition:transform .15s,border-color .15s}" +
+    ".ql-cmp:hover{border-color:#23483e;transform:translateY(-2px)}.ql-cmp.here{border-color:#23483e;background:#eef5ef}" +
+    ".ql-cmp b{flex-shrink:0;width:48px;height:48px;position:relative;display:grid;place-items:center}.ql-cmp b img{width:44px;height:44px}.ql-cmp b i{position:absolute;right:-6px;bottom:-4px;background:#23483e;color:#fff;border-radius:7px;padding:2px 5px;font:bold 10px/1.2 'Courier New',monospace;font-style:normal;letter-spacing:.06em}" +
+    ".ql-cmp span{display:flex;flex-direction:column;font-size:.92rem;font-weight:600;min-width:0}.ql-cmp small{font-weight:400;font-size:.8rem;color:#6a7a71}" +
+    "@media (max-width:560px){.ql-cmps{grid-template-columns:1fr}}" +
     ".ql-home{display:block;text-align:center;margin-top:14px;font-size:.9rem;text-decoration:underline;text-underline-offset:4px;color:#23483e}" +
     "@media (max-width:560px){.ql-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ql-btn{width:42px;height:42px}.ql-row{padding-top:16px}}" +
     ".zoomable{cursor:zoom-in}" +
@@ -52,7 +62,9 @@
       if (p.href) tiles += '<a class="ql-tile' + (p.id === cur ? " here" : "") + '" href="' + p.href + '">' + img + "<span>" + p.name + "</span></a>";
       else tiles += '<div class="ql-tile soon" aria-disabled="true">' + img + "<span>" + p.name + "</span><small>Coming soon</small></div>";
     });
-    veil.innerHTML = '<div class="ql-panel" role="dialog" aria-modal="true" aria-label="Quick look"><div class="ql-head"><span>QUICK LOOK</span><button type="button" class="ql-x" aria-label="Close">×</button></div><div class="ql-grid">' + tiles + '</div><a class="ql-home" href="/">Back to the Vistello home page</a></div>';
+    var cmp = "";
+    COMPARE.forEach(function (c) { cmp += '<a class="ql-cmp' + (location.pathname.indexOf(c.href) === 0 ? " here" : "") + '" href="' + c.href + '"><b><img src="/assets/quick/' + c.icon + '.webp" alt="" width="40" height="40"><i>VS</i></b><span>' + c.name + '<small>' + c.note + '</small></span></a>'; });
+    veil.innerHTML = '<div class="ql-panel" role="dialog" aria-modal="true" aria-label="Quick look"><div class="ql-head"><span>QUICK LOOK</span><button type="button" class="ql-x" aria-label="Close">×</button></div><div class="ql-grid">' + tiles + '</div><div class="ql-sub">COMPARE</div><div class="ql-cmps">' + cmp + '</div><a class="ql-home" href="/">Back to the Vistello home page</a></div>';
     document.body.appendChild(veil);
     var panel = veil.querySelector(".ql-panel");
     var place = function () { var r = btn.getBoundingClientRect(), pw = panel.offsetWidth, ph = panel.offsetHeight;
