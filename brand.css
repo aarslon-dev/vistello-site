@@ -126,3 +126,7 @@ html:not(.is-live) .live-only{display:none!important}
 @media(max-width:760px){.price-ladder{grid-template-columns:1fr 1fr}}
 /* Phones: the motion toggle becomes a small round pause/play button so it doesn't cover text */
 @media(max-width:760px){.motion-toggle{font-size:0!important;width:44px;height:44px;min-height:44px;padding:0!important;border-radius:50%;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));display:grid;place-items:center;opacity:.92}.motion-toggle::before{content:"";width:12px;height:14px;background:linear-gradient(90deg,#23483e 0 4px,transparent 4px 8px,#23483e 8px 12px)}.motion-toggle[aria-pressed=true]::before{width:13px;height:15px;margin-left:3px;background:#23483e;clip-path:polygon(0 0,100% 50%,0 100%)}}
+
+/* Dec 15: links inside running text must look like links */
+.faq-list details p a,.fp-note a,.source-note a,.fp-why-lead a,.lead a,.gnote a{color:#23483e;font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.faq-list details p a:hover,.fp-note a:hover,.source-note a:hover{color:#96456f}
