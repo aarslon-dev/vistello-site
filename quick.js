@@ -10,12 +10,12 @@
     { id: "outdoors", name: "Surf & snow", href: null, icon: "surf" }
   ];
   var css = "" +
-    ".ql-left{display:flex;align-items:center;gap:14px}" +
+    ".ql-row{display:flex;align-items:center;gap:12px;padding-top:22px}.ql-row+.fp-crumbs{padding-top:14px}.ql-row span{font:bold 11px/1.4 'Courier New',monospace;letter-spacing:.12em;color:#23483e;cursor:pointer}" +
     ".ql-btn{width:46px;height:46px;border-radius:12px;border:1.5px solid #c4dec7;background:#fff;display:grid;place-items:center;padding:0;cursor:pointer;flex-shrink:0}" +
     ".ql-btn:hover{border-color:#23483e}.ql-btn i{display:grid;grid-template-columns:8px 8px;gap:4px}.ql-btn b{width:8px;height:8px;border-radius:2px;background:#23483e;display:block}" +
-    ".ql-veil,.lb-veil{position:fixed;inset:0;z-index:1000;background:rgba(18,30,26,.55);display:flex;align-items:flex-start;justify-content:center;padding:96px max(16px,env(safe-area-inset-left,0px)) 24px}" +
+    ".ql-veil,.lb-veil{position:fixed;inset:0;z-index:1000;background:rgba(18,30,26,.35);display:flex;align-items:flex-start;justify-content:center;padding:96px max(16px,env(safe-area-inset-left,0px)) 24px}.ql-veil{display:block;padding:0}" +
     ".ql-veil[hidden],.lb-veil[hidden]{display:none}" +
-    ".ql-panel{background:#fafcf9;border-radius:20px;padding:22px 22px 18px;width:min(720px,100%);box-shadow:0 24px 60px rgba(0,0,0,.25)}" +
+    ".ql-panel{position:absolute;background:#fafcf9;border-radius:20px;padding:22px 22px 18px;width:min(720px,calc(100vw - 32px));box-shadow:0 24px 60px rgba(0,0,0,.25)}" +
     ".ql-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font:bold 12px/1.4 'Courier New',monospace;letter-spacing:.12em;color:#23483e}" +
     ".ql-x{border:0;background:none;font-size:28px;line-height:1;color:#23483e;width:44px;height:44px;cursor:pointer}" +
     ".ql-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}" +
@@ -25,7 +25,7 @@
     ".ql-tile.soon{opacity:.55;cursor:default}.ql-tile.soon img{filter:grayscale(1)}" +
     ".ql-tile small{font:10px/1.3 'Courier New',monospace;letter-spacing:.08em;text-transform:uppercase;color:#6a7a71}" +
     ".ql-home{display:block;text-align:center;margin-top:14px;font-size:.9rem;text-decoration:underline;text-underline-offset:4px;color:#23483e}" +
-    "@media (max-width:560px){.ql-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ql-veil{padding-top:84px}.ql-btn{width:42px;height:42px}.ql-left{gap:10px}}" +
+    "@media (max-width:560px){.ql-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ql-btn{width:42px;height:42px}.ql-row{padding-top:16px}}" +
     ".zoomable{cursor:zoom-in}" +
     ".lb-veil{align-items:center;padding:24px max(16px,env(safe-area-inset-left,0px));background:rgba(10,18,16,.86);flex-direction:column;gap:12px;cursor:zoom-out}" +
     ".lb-media{max-width:96vw;max-height:82vh;height:auto;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.4);background:#0b1a1f;object-fit:contain}" +
@@ -36,13 +36,15 @@
   function here() { var p = location.pathname; for (var i = 0; i < PAGES.length; i++) if (PAGES[i].href && p.indexOf(PAGES[i].href) === 0) return PAGES[i].id; return null; }
 
   /* ---- Quick look */
-  var header = document.querySelector(".site-header"), mark = header && header.querySelector(".wordmark");
-  if (header && mark) {
-    var left = document.createElement("div"); left.className = "ql-left";
+  var crumbs = document.querySelector(".fp-crumbs"), main = document.querySelector("main");
+  var anchor = crumbs || (main && main.firstElementChild);
+  if (anchor) {
+    var row = document.createElement("div"); row.className = "wrap ql-row";
     var btn = document.createElement("button"); btn.type = "button"; btn.className = "ql-btn";
     btn.setAttribute("aria-label", "Quick look: every feature page"); btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = "<i><b></b><b></b><b></b><b></b></i>";
-    header.insertBefore(left, mark); left.appendChild(btn); left.appendChild(mark);
+    var lab = document.createElement("span"); lab.textContent = "QUICK LOOK"; lab.setAttribute("aria-hidden", "true");
+    row.appendChild(btn); row.appendChild(lab); anchor.parentNode.insertBefore(row, anchor);
     var veil = document.createElement("div"); veil.className = "ql-veil"; veil.hidden = true;
     var cur = here(), tiles = "";
     PAGES.forEach(function (p) {
@@ -52,7 +54,14 @@
     });
     veil.innerHTML = '<div class="ql-panel" role="dialog" aria-modal="true" aria-label="Quick look"><div class="ql-head"><span>QUICK LOOK</span><button type="button" class="ql-x" aria-label="Close">×</button></div><div class="ql-grid">' + tiles + '</div><a class="ql-home" href="/">Back to the Vistello home page</a></div>';
     document.body.appendChild(veil);
-    var open = function () { veil.hidden = false; btn.setAttribute("aria-expanded", "true"); var f = veil.querySelector("a.ql-tile"); if (f) f.focus(); };
+    var panel = veil.querySelector(".ql-panel");
+    var place = function () { var r = btn.getBoundingClientRect(), pw = panel.offsetWidth, ph = panel.offsetHeight;
+      var x = Math.max(16, Math.min(r.left, window.innerWidth - pw - 16)), y = r.bottom + 10;
+      if (y + ph > window.innerHeight - 16) y = Math.max(16, window.innerHeight - ph - 16);
+      panel.style.left = x + "px"; panel.style.top = y + "px"; };
+    var open = function () { veil.hidden = false; place(); btn.setAttribute("aria-expanded", "true"); var f = veil.querySelector("a.ql-tile"); if (f) f.focus(); };
+    window.addEventListener("resize", function () { if (!veil.hidden) place(); });
+    lab.addEventListener("click", function () { veil.hidden ? open() : close(); });
     var close = function () { veil.hidden = true; btn.setAttribute("aria-expanded", "false"); btn.focus(); };
     btn.addEventListener("click", function () { veil.hidden ? open() : close(); });
     veil.addEventListener("click", function (e) { if (e.target === veil || e.target.closest(".ql-x")) close(); });
