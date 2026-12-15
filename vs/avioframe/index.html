@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vistello vs Avioframe: a flight display or a desk companion? · Vistello</title>
+<meta name="description" content="Avioframe is a dedicated display for the planes overhead. Vistello shows flights overhead too, plus your trains, weather, tides, cameras and AI agents on one touchscreen. An honest side-by-side.">
+<link rel="canonical" href="https://vistello.app/vs/avioframe/">
+<meta name="theme-color" content="#fafcf9">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Vistello"><meta property="og:url" content="https://vistello.app/vs/avioframe/">
+<meta property="og:title" content="Vistello vs Avioframe"><meta property="og:description" content="A flight display, or a desk companion that shows flights and much more? An honest side-by-side.">
+<meta property="og:image" content="https://vistello.app/media/62-flights-pages.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://vistello.app/media/62-flights-pages.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/motion.css"><link rel="stylesheet" href="/brand.css">
+<script src="/app.js" defer></script><script src="/motion.js" defer></script>
+<style>
+.fp-hero{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center;padding-block:56px 40px}
+.fp-hero h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.02;margin:.2em 0 .35em}
+.fp-hero .lead{font-size:1.15rem;line-height:1.55;max-width:34em}
+.fp-screen{border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(35,72,62,.18);background:#23483e;padding:10px}
+.fp-screen img,.fp-screen video{display:block;width:100%;height:auto;border-radius:10px}
+.fp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;padding-block:24px 56px}
+.fp-card h3{margin:.9em 0 .3em;font-size:1.35rem}
+.fp-card p{line-height:1.55}
+.fp-list{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:8px 0 56px;list-style:none;margin:0}
+.fp-list li{border-top:2px solid #c4dec7;padding-top:14px;line-height:1.5}
+.fp-list b{display:block;margin-bottom:4px}
+.fp-note{font-size:.92rem;opacity:.8;padding-bottom:40px}
+.fp-crumbs{font-size:.85rem;letter-spacing:.06em;padding-top:28px}
+.fp-why{padding-block:24px 8px}
+.fp-why h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin:.2em 0 .4em}
+.fp-why-lead{font-size:1.15rem;line-height:1.55;max-width:40em;margin-bottom:28px}
+.fp-crumbs a{color:inherit}
+@media (max-width:820px){.fp-hero,.fp-grid{grid-template-columns:1fr}.fp-list{grid-template-columns:1fr}}
+.fp-see{padding-block:24px 48px}
+.fp-feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin:18px 0 22px}
+.fp-feat{min-width:0}
+.fp-feat figure{margin:0 0 14px;border-radius:14px;overflow:hidden;border:1.5px solid #c4dec7;background:#e6efe7;aspect-ratio:10/7}
+.fp-feat video,.fp-feat img{display:block;width:100%;height:100%;object-fit:cover}
+.fp-feat h3{font-family:inherit;font-size:1.12rem;font-weight:650;letter-spacing:0;margin:0 0 6px;line-height:1.3}
+.fp-feat p{margin:0;font-size:.98rem;line-height:1.55;opacity:.85}
+.fp-pending{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;opacity:.6;border:2px dashed #a9c9ae;border-radius:12px;box-sizing:border-box}
+@media (max-width:900px){.fp-feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fp-feats{grid-template-columns:1fr}}
+.fp-metros{padding-block:24px 40px}
+.fp-metros h2{margin:6px 0 22px}
+.fp-metro-grid{display:grid;gap:26px}
+.fp-metro-group h3{font-family:inherit;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;opacity:.7}
+.fp-metro-group ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.fp-metro-group li{border:1.5px solid #c4dec7;border-radius:12px;padding:10px 14px;display:grid;gap:2px}
+.fp-metro-group li b{font-size:1.02rem}
+.fp-metro-group li span{font-size:.9rem;opacity:.8}
+.fp-metro-group li i{font-style:normal;font-size:.78rem;letter-spacing:.04em;margin-top:4px;justify-self:start;border-radius:999px;padding:2px 9px}
+.st-live{background:#d9eedd}.st-part{background:#eef0d6}.st-key{background:#e9e6f0}
+.fp-loc{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin:-4px 0 4px}
+.fp-feat figure{position:relative}
+@media (max-width:900px){.fp-metro-group ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.fp-metro-group ul{grid-template-columns:1fr}}
+</style><style>.fp-loc-dark{background:rgba(255,255,255,.92)}.fp-feat figure.dark{background:#0b1a1f;border-color:#0b1a1f}.fp-feat figure.light{background:#e4edf1}.fp-feat figure img.contain{object-fit:contain}.fp-feat figure.dark img.contain{object-fit:contain;padding:14px;box-sizing:border-box}.fp-coverage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 18px}.fp-coverage div{border:1.5px solid #c4dec7;border-radius:12px;padding:14px 16px;min-width:0}.fp-coverage b{display:block;font-size:1.02rem;margin-bottom:4px}.fp-coverage span{font-size:.93rem;line-height:1.5;opacity:.85}@media (max-width:820px){.fp-coverage{grid-template-columns:1fr}}</style>
+<style>.cmp-wrap{overflow-x:auto;margin:10px 0 12px;border:1.5px solid #c4dec7;border-radius:16px}
+.cmp{width:100%;border-collapse:collapse;min-width:640px;font-size:.98rem;line-height:1.5}
+.cmp th,.cmp td{padding:14px 16px;text-align:left;vertical-align:top;border-top:1px solid #dbe8dd}
+.cmp thead th{border-top:0;background:#eef5ef;font:bold 12px/1.4 'Courier New',monospace;letter-spacing:.1em;text-transform:uppercase;color:#23483e}
+.cmp tbody th{width:18%;font-weight:600;color:#23483e}
+.cmp td:nth-child(2){background:#f6faf6}
+.cmp-pick{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:8px 0 10px}
+.cmp-pick div{border:1.5px solid #c4dec7;border-radius:16px;padding:18px 20px;min-width:0}
+.cmp-pick h3{font-family:inherit;font-size:1.15rem;font-weight:650;letter-spacing:0;margin:0 0 8px}
+.cmp-pick ul{margin:0;padding-left:1.1em;line-height:1.6}
+@media (max-width:760px){.cmp-pick{grid-template-columns:1fr}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Vistello", "item": "https://vistello.app/"}, {"@type": "ListItem", "position": 2, "name": "Vistello vs Avioframe", "item": "https://vistello.app/vs/avioframe/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Vistello a flight tracker?", "acceptedAnswer": {"@type": "Answer", "text": "Flights overhead is one of the things Vistello shows. It puts the planes over your home on a radar scope, lists them, and gives each one its own page with route, aircraft and photo. The same screen also shows your trains, the weather, the tide, your cameras and your AI agents."}}, {"@type": "Question", "name": "Which one has more flight views?", "acceptedAnswer": {"@type": "Answer", "text": "Avioframe. It's built only for flights and offers over ten views, over fifteen on its Gallery. Vistello has three flight views today: the scope, the list and a page for each plane."}}, {"@type": "Question", "name": "Does Vistello need a computer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A free app on your computer gathers the data and sends it to Vistello over your home Wi-Fi. It runs on Windows today, with a Mac app planned for launch. Avioframe is set up from a phone and doesn't need a computer."}}, {"@type": "Question", "name": "Can I use my own ADS-B receiver?", "acceptedAnswer": {"@type": "Answer", "text": "With Vistello, yes: the app can read your own receiver directly. Avioframe's site doesn't mention it."}}, {"@type": "Question", "name": "Is Vistello affiliated with Avioframe?", "acceptedAnswer": {"@type": "Answer", "text": "No. Avioframe is a product of PandaMind GmbH. Its details here come from avioframe.com, checked on December 15, 2026. If something has changed, tell us at info@imaginadev.com and we'll update this page."}}]}</script>
+</head><body>
+<header class="site-header"><a class="wordmark" href="/" aria-label="Vistello home"><img class="logo-full" src="/assets/vistello-logo-final.svg" alt="Vistello" width="168" height="42"></a><nav aria-label="Main navigation"><a href="/#features">Explore</a><a href="/#how">How it works</a><a class="button small" href="#signup">Join the list</a></nav></header>
+<main id="top">
+<div class="wrap fp-crumbs"><a href="/">VISTELLO</a> / COMPARE / AVIOFRAME</div>
+
+<section class="wrap fp-hero">
+<div><p class="eyebrow">VISTELLO VS AVIOFRAME</p>
+<h1>A flight display, or a desk companion?</h1>
+<p class="lead">Avioframe is built for one thing: the planes above your home, shown in more than a dozen styles. Vistello shows the planes overhead too, and on the same screen your next train, the weather, the tide, your cameras and your AI agents. Here's how they compare, honestly.</p>
+<p><a class="button" href="#compare">See the comparison</a></p></div>
+<figure class="fp-screen"><video class="clip" muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/62-flights-pages.webp" width="680" height="474" aria-label="Vistello's flight pages for three planes landing in New York"><source src="/media/62-flights-pages.mp4" type="video/mp4"><source src="/media/62-flights-pages.webm" type="video/webm"></video><figcaption class="fp-note" style="padding:8px 4px 0;color:#eef5ef">Vistello's flight pages: real planes over New York, recorded on the prototype.</figcaption></figure>
+</section>
+
+<section class="wrap fp-see" id="compare"><p class="eyebrow">SIDE BY SIDE</p>
+<div class="cmp-wrap"><table class="cmp"><thead><tr><th scope="col"></th><th scope="col">Vistello</th><th scope="col">Avioframe</th></tr></thead><tbody><tr><th scope="row">What it is</th><td>A desk companion: one touchscreen for flights, trains, weather, tides, cameras and your AI agents</td><td>A flight display: the planes above your address, in many styles</td></tr><tr><th scope="row">Screen sizes</th><td>7″ and 10.1″ touchscreens</td><td>1.54″ (AvioMini), 4.3″ (Live), 10.1″ and 15.6″ touchscreens (Gallery)</td></tr><tr><th scope="row">Flight views</th><td>Radar scope of your sky, a list of what's up there, a page for every plane</td><td>Over ten views (over fifteen on the Gallery): split-flap, LED board, poster, radar, departure board, runway, tower, cockpit, blueprint, spotter card, kids and more</td></tr><tr><th scope="row">A plane's details</th><td>Airline and flight, route with miles flown and to go, arrival estimate, aircraft with a credited photo, altitude, speed, heading, distance from you</td><td>Airline, flight number, route, altitude and speed; aircraft drawn in airline livery</td></tr><tr><th scope="row">Routes</th><td>Shown only when the plane's position and heading agree with the route; otherwise Route unknown</td><td>Not described</td></tr><tr><th scope="row">Private aircraft</th><td>Shown as PRIVATE, with no identity, route or photo</td><td>Not described</td></tr><tr><th scope="row">Flight data</th><td>Community ADS-B receivers (adsb.lol), or your own receiver</td><td>The open ADS-B network</td></tr><tr><th scope="row">Everything else</th><td>Live trains in 14 metro areas, weather with radar, tides, home cameras and doorbell, AI agent status, calendar and clock</td><td>Flights only</td></tr><tr><th scope="row">Setup</th><td>A free app on your computer (Windows today, Mac planned for launch) sends everything over your home Wi-Fi</td><td>From your phone: connect to Wi-Fi and set your location, no app</td></tr><tr><th scope="row">Subscription</th><td>None</td><td>None mentioned</td></tr><tr><th scope="row">Price</th><td>Kickstarter pricing to be announced; early backers get up to 40% off</td><td>$89 (AvioMini), $129 (Live), $279 (Gallery 10.1″), $399 (Gallery 15.6″), shipping included</td></tr><tr><th scope="row">Availability</th><td>Prototype working today; Kickstarter coming</td><td>AvioMini and Live in stock; Gallery ships December 2026</td></tr></tbody></table></div>
+<p class="fp-note">Avioframe details from avioframe.com, checked December 15, 2026. "Not described" means we couldn't find it on their site. Vistello is not affiliated with Avioframe or PandaMind GmbH.</p>
+</section>
+
+<section class="wrap fp-why"><p class="eyebrow">WHICH ONE IS FOR YOU</p>
+<h2>It depends on what<br>you want to look at.</h2>
+<div class="cmp-pick">
+<div><h3>Choose Avioframe if</h3><ul><li>Planes are the whole point, and you want many ways to show them</li><li>You want a tiny screen for a shelf, or a big one for the living room</li><li>You'd rather set it up from your phone with no computer involved</li></ul></div>
+<div><h3>Choose Vistello if</h3><ul><li>You want flights overhead and everything else you check during the day on one screen</li><li>You commute, follow the weather or the tide, or keep an eye on cameras or AI agents</li><li>You like knowing a route is confirmed, and that private aircraft stay private</li></ul></div>
+</div>
+<p style="margin:18px 0 48px"><a href="/flights/" style="font-weight:600;color:inherit">See Vistello's flights overhead →</a></p>
+</section>
+
+<section class="faq-section section wrap" id="faq"><div><p class="eyebrow">QUESTIONS</p><h2>Before you<br>choose.</h2></div><div class="faq-list">
+<details><summary>Is Vistello a flight tracker?</summary><p>Flights overhead is one of the things Vistello shows. It puts the planes over your home on a radar scope, lists them, and gives each one its own page with route, aircraft and photo. The same screen also shows your trains, the weather, the tide, your cameras and your AI agents.</p></details><details><summary>Which one has more flight views?</summary><p>Avioframe. It&#x27;s built only for flights and offers over ten views, over fifteen on its Gallery. Vistello has three flight views today: the scope, the list and a page for each plane.</p></details><details><summary>Does Vistello need a computer?</summary><p>Yes. A free app on your computer gathers the data and sends it to Vistello over your home Wi-Fi. It runs on Windows today, with a Mac app planned for launch. Avioframe is set up from a phone and doesn&#x27;t need a computer.</p></details><details><summary>Can I use my own ADS-B receiver?</summary><p>With Vistello, yes: the app can read your own receiver directly. Avioframe&#x27;s site doesn&#x27;t mention it.</p></details><details><summary>Is Vistello affiliated with Avioframe?</summary><p>No. Avioframe is a product of PandaMind GmbH. Its details here come from avioframe.com, checked on December 15, 2026. If something has changed, tell us at <a href="mailto:info@imaginadev.com">info@imaginadev.com</a> and we&#x27;ll update this page.</p></details>
+</div></section>
+
+<section class="signup-section" id="signup"><div class="wrap"><p class="eyebrow">EARLY-BIRD PRICING</p><h2>Flights, and<br>everything else<span>.</span></h2><p>Vistello is getting ready for Kickstarter. Subscribers get the campaign link before anyone else, along with progress and the launch date.</p><form class="signup-form" aria-label="Get Vistello launch updates"><label class="sr-only" for="footer-email">Email address</label><div class="email-row"><input id="footer-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required><button class="button dark-button" type="submit">Notify me first</button></div><div class="honeypot" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div><p class="offer">We’ll email you the moment early-bird spots open.</p><p class="fineprint">No spam. One email a week at most. Unsubscribe any time.</p><p class="form-message" role="status"></p></form><p style="margin-top:28px"><a href="/#features">See everything else Vistello shows →</a></p></div></section>
+</main>
+<footer class="site-footer wrap"><div class="footer-top"><a class="wordmark" href="/"><img class="logo-full" src="/assets/vistello-logo-final.svg" alt="Vistello" width="168" height="42"></a><p>A little presence. A wider view.</p></div><div class="footer-bottom"><span>Made by <a href="https://imaginadev.com">ImaginaDev</a> · © 2026 ImaginaDev LLC</span><a href="mailto:info@imaginadev.com">info@imaginadev.com</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/credits.html">Data sources</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e7749627d72846abbfeec7f2eab539fe"}'></script>
+<script src="/quick.js" defer></script>
+</body></html>
