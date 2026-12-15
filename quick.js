@@ -8,7 +8,7 @@
     { id: "agents", name: "AI agents", href: "/agents/", icon: "agents" },
     { id: "cameras", name: "Cameras & doorbell", href: null, icon: "cameras" },
     { id: "outdoors", name: "Surf & snow", href: null, icon: "surf" },
-    { id: "puzzles", name: "Daily puzzles", href: "/#games", icon: "puzzles", soon: true }
+    { id: "puzzles", name: "Daily puzzles", href: "/#games", icon: "puzzle-games", soon: true }
   ];
   var COMPARE = [
     { name: "Vistello vs Avioframe", note: "Flight displays", href: "/vs/avioframe/", icon: "flights" }
