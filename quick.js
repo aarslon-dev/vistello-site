@@ -12,7 +12,8 @@
   ];
   var COMPARE = [
     { name: "Vistello vs Avioframe", note: "Flight displays", href: "/vs/avioframe/", icon: "flights" },
-    { name: "Vistello vs Tidbyt", note: "A Tidbyt alternative", href: "/vs/tidbyt/", icon: "weather" }
+    { name: "Vistello vs Tidbyt", note: "A Tidbyt alternative", href: "/vs/tidbyt/", icon: "weather" },
+    { name: "Vistello vs LEDABLE", note: "LED pixel displays", href: "/vs/ledable/", icon: "subway" }
   ];
   var css = "" +
     ".ql-row{display:flex;align-items:center;gap:12px;padding-top:22px}.ql-row+.fp-crumbs{padding-top:14px}.ql-row span{font:bold 11px/1.4 'Courier New',monospace;letter-spacing:.12em;color:#23483e;cursor:pointer}" +
