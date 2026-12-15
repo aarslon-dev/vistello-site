@@ -7,6 +7,7 @@ Vistello is made by ImaginaDev LLC. It works with a free companion app on Window
 ## Pages
 
 - [Vistello home](https://vistello.app/): what Vistello shows (weather and radar, live transit in 14 cities, flights overhead, tides, AI agent status, cameras and doorbell, home-lab tiles; surf and snow forecasts in development), how it connects, the FAQ and the launch list.
+- [Tides](https://vistello.app/tides/): the live tide display: high tide moving through the harbor as color and motion instead of a table, Close and Wide views, the week ahead, water temperature, US coasts from NOAA, not for navigation.
 - [Privacy](https://vistello.app/privacy.html): what the website and the email list collect.
 - [Terms](https://vistello.app/terms.html): terms of use for the website.
 - [Data sources](https://vistello.app/credits.html): the weather, transit, flight, tide and map data Vistello uses, with credits.

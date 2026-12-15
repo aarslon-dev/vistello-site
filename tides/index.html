@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A live tide display for your desk · Vistello</title>
+<meta name="description" content="Not another tide table. Vistello, a touchscreen desk companion, shows the tide as moving water: high tide rolling in from the ocean, through the harbor and up the river, with live NOAA levels, the next high and low and the water temperature.">
+<link rel="canonical" href="https://vistello.app/tides/">
+<meta name="theme-color" content="#fafcf9">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Vistello"><meta property="og:url" content="https://vistello.app/tides/">
+<meta property="og:title" content="Watch the tide come in, on your desk"><meta property="og:description" content="Vistello shows high tide rolling in, station by station, with the next high and low and the water temperature.">
+<meta property="og:image" content="https://vistello.app/media/40-tides-harbor-wide.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://vistello.app/media/40-tides-harbor-wide.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/motion.css"><link rel="stylesheet" href="/brand.css">
+<script src="/app.js" defer></script><script src="/motion.js" defer></script>
+<style>
+.fp-hero{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center;padding-block:56px 40px}
+.fp-hero h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.02;margin:.2em 0 .35em}
+.fp-hero .lead{font-size:1.15rem;line-height:1.55;max-width:34em}
+.fp-screen{border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(35,72,62,.18);background:#23483e;padding:10px}
+.fp-screen img,.fp-screen video{display:block;width:100%;height:auto;border-radius:10px}
+.fp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;padding-block:24px 56px}
+.fp-card h3{margin:.9em 0 .3em;font-size:1.35rem}
+.fp-card p{line-height:1.55}
+.fp-list{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:8px 0 56px;list-style:none;margin:0}
+.fp-list li{border-top:2px solid #c4dec7;padding-top:14px;line-height:1.5}
+.fp-list b{display:block;margin-bottom:4px}
+.fp-note{font-size:.92rem;opacity:.8;padding-bottom:40px}
+.fp-crumbs{font-size:.85rem;letter-spacing:.06em;padding-top:28px}
+.fp-why{padding-block:24px 8px}
+.fp-why h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;margin:.2em 0 .4em}
+.fp-why-lead{font-size:1.15rem;line-height:1.55;max-width:40em;margin-bottom:28px}
+.fp-crumbs a{color:inherit}
+@media (max-width:820px){.fp-hero,.fp-grid{grid-template-columns:1fr}.fp-list{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Vistello","item":"https://vistello.app/"},{"@type":"ListItem","position":2,"name":"Tides","item":"https://vistello.app/tides/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Where does Vistello's tide data come from?","acceptedAnswer":{"@type":"Answer","text":"From NOAA Tides & Currents: the predicted tide for each station, and the measured water level and temperature where the station reports them."}},
+{"@type":"Question","name":"Does the tide display work outside the United States?","acceptedAnswer":{"@type":"Answer","text":"Not yet. Today it covers US coasts from NOAA tide stations. Tides for other countries are planned for an update after launch."}},
+{"@type":"Question","name":"Can I use Vistello for navigation?","acceptedAnswer":{"@type":"Answer","text":"No. The harbor view is interpolated between stations and is meant for planning a day on or near the water, not for navigation."}},
+{"@type":"Question","name":"What is the difference between Close and Wide?","acceptedAnswer":{"@type":"Answer","text":"Close shows the harbor around your station. Wide shows the whole region, for example Long Island Sound out to Montauk and the ocean side down to Sandy Hook. Vistello remembers your choice."}},
+{"@type":"Question","name":"Why do some places show only the week view?","acceptedAnswer":{"@type":"Answer","text":"The animated harbor needs enough tide stations nearby to draw the high tide moving in. Where there are too few, or the area is mostly open ocean, Vistello shows the week ahead instead of a map that could mislead."}},
+{"@type":"Question","name":"Does Vistello need a phone to work?","acceptedAnswer":{"@type":"Answer","text":"No. A free app on your computer gathers the tide data and sends it to Vistello over your home Wi-Fi."}}]}</script>
+</head><body>
+<header class="site-header"><a class="wordmark" href="/" aria-label="Vistello home"><img class="logo-full" src="/assets/vistello-logo-final.svg" alt="Vistello" width="168" height="42"></a><nav aria-label="Main navigation"><a href="/#features">Explore</a><a href="/#how">How it works</a><a class="button small" href="#signup">Join the list</a></nav></header>
+<main id="top">
+<div class="wrap fp-crumbs"><a href="/">VISTELLO</a> / TIDES</div>
+
+<section class="wrap fp-hero">
+<div><p class="eyebrow">TIDES &amp; WATER <span class="availability">Working today on the prototype</span></p>
+<h1>A live tide display for your desk.</h1>
+<p class="lead">Most tide apps give you a table of times and a line chart. Vistello shows you the water itself: watch high tide roll in from the ocean, through the harbor and up the river, station by station, on a small screen beside your monitor.</p>
+<p><a class="button" href="#signup">Join the list</a></p></div>
+<figure class="fp-screen"><video class="clip" muted loop playsinline autoplay disablepictureinpicture preload="metadata" poster="/media/13-tides-ny.webp" width="1024" height="600" aria-label="Vistello's harbor view: high tide moving through New York harbor, rendered from real NOAA predictions"><source src="/media/13-tides-ny.mp4" type="video/mp4"><source src="/media/13-tides-ny.webm" type="video/webm"></video></figure>
+</section>
+
+<section class="wrap fp-why"><p class="eyebrow">A DIFFERENT WAY TO SEE THE TIDE</p>
+<h2>Not a table.<br>The tide itself.</h2>
+<p class="fp-why-lead">Everywhere else, the tide is a list of numbers you have to read and picture in your head. We turned the same NOAA data into something you understand in a glance: the water rises, falls and moves across the map, the way it does outside.</p>
+<ul class="fp-list">
+<li><b>Color is the water level</b>Deeper blue means higher water, paler means lower. You see where the tide is high right now without reading a single number.</li>
+<li><b>Watch it travel</b>High tide does not arrive everywhere at once. It sweeps from the ocean into the harbor and up the river, and Vistello animates that path, station by station.</li>
+<li><b>The numbers are still there</b>Gauges show each station's level and next high, and the week view lists every high and low, for when you want the exact time.</li>
+</ul></section>
+
+<section class="wrap fp-grid">
+<div class="fp-card"><figure class="fp-screen"><img src="/media/40-tides-harbor-wide.webp" width="1024" height="600" alt="Vistello's Wide harbor view: Long Island Sound and the ocean side, with tide gauges at New York, Saugatuck, South Jamesport, Smith Point Bridge and Block Island" loading="lazy"></figure>
+<h3>The harbor, moving.</h3><p>Darker water is higher water. Press play and the high tide sweeps in; drag the timeline to any hour of the next day. Gauges show each station's level and its next high. Switch between <b>Close</b>, the harbor around your station, and <b>Wide</b>, the whole region.</p></div>
+<div class="fp-card"><figure class="fp-screen"><img src="/media/41-tides-week.webp" width="1024" height="600" alt="Vistello's week view for a tide station: the tide curve for each day with every high and low, and the level now" loading="lazy"></figure>
+<h3>The week ahead.</h3><p>Every high and low for seven days, on one screen, with the level now and whether it is rising or falling. When a station also measures the water, Vistello shows the measured level beside the prediction.</p></div>
+</section>
+
+<section class="wrap"><p class="eyebrow">THE DETAILS</p>
+<ul class="fp-list">
+<li><b>At a glance on your home screen</b>The level now, rising or falling, the next high and low, and the day's curve, in a small tile.</li>
+<li><b>Water temperature</b>Where the station measures it, alongside the tide.</li>
+<li><b>Bays behind the barrier islands</b>Tide reaches bays late through the inlets, so a bay gets its own timing from its own stations, never the ocean's. A bay with no station is shown as no data.</li>
+<li><b>US coasts</b>From NOAA tide stations. Where there are too few stations for a fair map, you get the week view instead.</li>
+<li><b>Honest about the source</b>Every screen names NOAA Tides &amp; Currents and says plainly: not for navigation.</li>
+<li><b>For anglers and boaters</b>The same tide feeds Vistello's Fishing and Boating views, in development for launch.</li>
+</ul>
+<p class="fp-note">Tides from NOAA Tides &amp; Currents. Maps © OpenStreetMap contributors. For planning a day out, not for navigation. Tides outside the US are planned for an update after launch.</p>
+</section>
+
+<section class="faq-section section wrap" id="faq"><div><p class="eyebrow">TIDE QUESTIONS</p><h2>Before you<br>head out.</h2></div><div class="faq-list">
+<details><summary>Where does Vistello's tide data come from?</summary><p>From NOAA Tides &amp; Currents: the predicted tide for each station, and the measured water level and temperature where the station reports them.</p></details>
+<details><summary>Does the tide display work outside the United States?</summary><p>Not yet. Today it covers US coasts from NOAA tide stations. Tides for other countries are planned for an update after launch.</p></details>
+<details><summary>Can I use Vistello for navigation?</summary><p>No. The harbor view is interpolated between stations and is meant for planning a day on or near the water, not for navigation.</p></details>
+<details><summary>What is the difference between Close and Wide?</summary><p>Close shows the harbor around your station. Wide shows the whole region, for example Long Island Sound out to Montauk and the ocean side down to Sandy Hook. Vistello remembers your choice.</p></details>
+<details><summary>Why do some places show only the week view?</summary><p>The animated harbor needs enough tide stations nearby to draw the high tide moving in. Where there are too few, or the area is mostly open ocean, Vistello shows the week ahead instead of a map that could mislead.</p></details>
+<details><summary>Does Vistello need a phone to work?</summary><p>No. A free app on your computer gathers the tide data and sends it to Vistello over your home Wi-Fi.</p></details>
+</div></section>
+
+<section class="signup-section" id="signup"><div class="wrap"><p class="eyebrow">EARLY-BIRD PRICING</p><h2>Watch the tide<br>from your desk<span>.</span></h2><p>Vistello is getting ready for Kickstarter. Subscribers get the campaign link before anyone else, along with progress and the launch date.</p><form class="signup-form" aria-label="Get Vistello launch updates"><label class="sr-only" for="footer-email">Email address</label><div class="email-row"><input id="footer-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required><button class="button dark-button" type="submit">Notify me first</button></div><div class="honeypot" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div><p class="offer">We’ll email you the moment early-bird spots open.</p><p class="fineprint">No spam. One email a week at most. Unsubscribe any time.</p><p class="form-message" role="status"></p></form><p style="margin-top:28px"><a href="/#features">See everything else Vistello shows →</a></p></div></section>
+</main>
+<footer class="site-footer wrap"><div class="footer-top"><a class="wordmark" href="/"><img class="logo-full" src="/assets/vistello-logo-final.svg" alt="Vistello" width="168" height="42"></a><p>A little presence. A wider view.</p></div><div class="footer-bottom"><span>Made by <a href="https://imaginadev.com">ImaginaDev</a> · © 2026 ImaginaDev LLC</span><a href="mailto:info@imaginadev.com">info@imaginadev.com</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/credits.html">Data sources</a></div></footer>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e7749627d72846abbfeec7f2eab539fe"}'></script>
+</body></html>
