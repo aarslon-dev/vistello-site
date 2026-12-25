@@ -31,7 +31,7 @@
     "a.ql-tile:hover{border-color:#23483e;transform:translateY(-2px)}a.ql-tile{transition:transform .15s,border-color .15s}" +
     ".ql-tile img{width:64px;height:64px}.ql-tile.here{border-color:#23483e;background:#eef5ef}" +
     ".ql-tile.soon{opacity:.55;cursor:default}.ql-tile.soon img{filter:grayscale(1)}" +
-    ".ql-tile.soonlink img{opacity:.8}" +
+    ".ql-tile.soonlink{opacity:.55}.ql-tile.soonlink img{filter:grayscale(1)}" +
     ".ql-tile small{font:10px/1.3 'Courier New',monospace;letter-spacing:.08em;text-transform:uppercase;color:#6a7a71}" +
     ".ql-sub{font:bold 11px/1.4 'Courier New',monospace;letter-spacing:.12em;color:#5d6d64;margin:16px 0 8px}" +
     ".ql-cmps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}" +
