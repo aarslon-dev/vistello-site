@@ -150,5 +150,5 @@ html:not(.is-live) .live-only{display:none!important}
 .gq-card .gq-scan{text-align:center;font-size:13px;margin:10px 0 16px}
 .gq-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:8px;background:#23483e;color:#fff;font-weight:bold;font-size:14px}.gq-btn:hover{background:#2f5d50}
 
-/* Dec 24: the SynQDoc chat bubble sits bottom right, so the motion toggle moves to bottom left */
-.motion-toggle{right:auto!important;left:max(16px,env(safe-area-inset-left,0px))!important}
+/* Dec 24: the SynQDoc chat bubble sits bottom right, so the motion toggle sits just above it */
+.motion-toggle{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 76px)!important}
