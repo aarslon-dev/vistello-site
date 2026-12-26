@@ -7,7 +7,7 @@
     { id: "tides", name: "Tides", href: "/tides/", icon: "tide" },
     { id: "agents", name: "AI agents", href: "/agents/", icon: "agents" },
     { id: "cameras", name: "Cameras & doorbell", href: null, icon: "cameras" },
-    { id: "outdoors", name: "Surf & snow", href: null, icon: "surf" },
+    { id: "outdoors", name: "Outdoors", href: "/outdoors/", icon: "surf" },
     { id: "puzzles", name: "Daily puzzles", href: "/#games", icon: "puzzle-games", soon: true }
   ];
   var COMPARE = [
