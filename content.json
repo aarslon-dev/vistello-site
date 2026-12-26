@@ -5,10 +5,6 @@
    "icon": "history"
   },
   {
-   "label": "Wind sports, fishing and boating",
-   "icon": "outdoors"
-  },
-  {
    "label": "Financial data (opt-in)",
    "icon": "finance"
   },
@@ -32,10 +28,6 @@
   {
    "label": "Screenshots and screen recording",
    "icon": "capture"
-  },
-  {
-   "label": "Sky and space: ISS passes, space weather, earthquakes",
-   "icon": "space"
   },
   {
    "label": "Voice",
