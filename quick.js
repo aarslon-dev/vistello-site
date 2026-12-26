@@ -6,7 +6,7 @@
     { id: "flights", name: "Flights overhead", href: "/flights/", icon: "flights" },
     { id: "tides", name: "Tides", href: "/tides/", icon: "tide" },
     { id: "agents", name: "AI agents", href: "/agents/", icon: "agents" },
-    { id: "cameras", name: "Cameras & doorbell", href: null, icon: "cameras" },
+    { id: "cameras", name: "Cameras & doorbell", href: "/cameras/", icon: "cameras" },
     { id: "outdoors", name: "Outdoors", href: "/outdoors/", icon: "surf" },
     { id: "puzzles", name: "Daily puzzles", href: "/#games", icon: "puzzle-games", soon: true }
   ];
